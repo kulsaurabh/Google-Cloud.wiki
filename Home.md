@@ -5,6 +5,7 @@ Thousands
 Millions
 Billons - True
 Trillons
+
 How many regions in Glogle Cloud in across the world?
 10 Regions
 15 Regions - True
